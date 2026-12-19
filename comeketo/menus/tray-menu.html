@@ -91,7 +91,7 @@ a:hover{color:#fff5e4}
     linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.01)),
     radial-gradient(circle at top left,rgba(209,162,87,.10),transparent 55%);
   border:1px solid var(--line);border-radius:28px;
-  display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center;
+  display:grid;grid-template-columns:1fr 1.35fr;gap:34px;align-items:center;
 }
 .hero::before{
   content:"";position:absolute;inset:0;
@@ -117,7 +117,7 @@ a:hover{color:#fff5e4}
 }
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;gap:22px}
-  .hero-visual{order:-1;max-width:480px;margin:0 auto}
+  .hero-visual{order:-1;max-width:none;width:100%;margin:0 auto}
 }
 .badge{
   display:inline-block;padding:8px 14px;border-radius:999px;
@@ -130,6 +130,8 @@ h1{
   margin:18px 0 14px;font-weight:600;letter-spacing:-.5px;
 }
 h1 .accent{color:var(--gold);font-style:italic;font-weight:500}
+.hero h1{font-size:clamp(34px,3.7vw,56px)}
+.hero h1 .nw{white-space:nowrap}
 .lede{max-width:780px;color:#d0bea6;line-height:1.85;font-size:15.5px}
 .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .pill{
@@ -890,7 +892,7 @@ footer.foot a{color:var(--gold-soft)}
   <section class="hero">
     <div>
       <span class="badge">Catering by the Tray</span>
-      <h1>Italian · Mexican · <span class="accent">American</span><br>Tray Menu</h1>
+      <h1><span class="nw">Italian · Mexican ·</span><br><span class="nw"><span class="accent">American</span> Tray Menu</span></h1>
       <p class="lede">Bring Comeketo Catering home to a party with friends or to your next work event. Ordering by the tray is easy — small trays feed roughly <strong style="color:var(--gold-soft)">10 people</strong>, large trays roughly <strong style="color:var(--gold-soft)">20 people</strong>, unless otherwise noted. All items are à la carte, and our staff is happy to help you plan the perfect spread.</p>
       <div class="meta-row">
         <span class="pill">199 Main Street, Fitchburg MA</span>
@@ -1346,7 +1348,7 @@ footer.foot a{color:var(--gold-soft)}
   </section>
 
   <footer class="foot">
-    Comeketo Catering · 199 Main Street, Fitchburg MA 01420 · <a href="https://comeketocatering.com">comeketocatering.com</a> · Tray menu by Raw AI · v3.0.0
+    Comeketo Catering · 199 Main Street, Fitchburg MA 01420 · <a href="https://comeketocatering.com">comeketocatering.com</a> · Tray menu by Raw AI · v3.0.1
   </footer>
 </div>
 
